@@ -2,6 +2,10 @@
 
 RG-IVD is a large-scale traffic surveillance dataset captured from fixed-viewpoint cameras at urban road intersections. The dataset is designed for region-guided vehicle detection research, covering 15 representative intersection scenarios grouped into four scene categories across 6,614 annotated frames.
 
+## Dataset Link
+链接: https://pan.baidu.com/s/10RxFqut3jRzfqx_LjSML-A?pwd=nsa7 提取码: nsa7 
+
+
 ## Dataset Overview
 
 | Property | Value |
